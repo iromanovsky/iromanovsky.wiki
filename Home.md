@@ -1,6 +1,8 @@
 Welcome to the iromanovsky wiki!
 
-[link to page about me](../wiki/About-Me)
+[About Me](../wiki/About-Me)
 
-[link to my profile home](../../)
+[Repo root](../)
+
+[Profile root](../../)
 
