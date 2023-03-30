@@ -1,3 +1,3 @@
 Welcome to the iromanovsky wiki!
 
-[link to page](../Home/)
+[link to page](../About-Me)
