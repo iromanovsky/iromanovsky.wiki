@@ -1,3 +1,5 @@
 Some links about me
 
-Mu Credly page: https://www.credly.com/users/irom/badges
+My Credly page: https://www.credly.com/users/irom/badges
+
+My blog repo https://blog.irom.info/
