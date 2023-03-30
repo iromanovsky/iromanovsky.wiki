@@ -2,8 +2,12 @@ Some links about me
 
 My Credly page: https://www.credly.com/users/irom/badges
 
-My blog repo https://blog.irom.info/
+Blog repo [ssl enforced] 
+- https://blog.irom.info/
+- https://iromanovsky.github.io/blog/
 
-Static repo https://static.irom.info/
+Static repo  [ssl not enfored]
+- https://static.irom.info/
+- https://iromanovsky.github.io/blog/
 
-https://[iromanovsky.github.io](https://iromanovsky.github.io/)/
+https://iromanovsky.github.io
